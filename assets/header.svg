@@ -76,68 +76,68 @@
     </text>
   </g>
 
-  <!-- RIGHT: 7x7 geometric pixel grid emblem -->
+  <!-- RIGHT: 7x7 GitHub-style commit heatmap grid -->
   <g transform="translate(980, 70)">
     <defs>
-      <rect id="pixel" x="0" y="0" width="26" height="26" rx="4" fill="#1f2937"/>
+      <rect id="heatPixel" x="0" y="0" width="26" height="26" rx="4" fill="#161b22"/>
     </defs>
-    <!-- Grid data: 1=accent green, 0=slate -->
+    <!-- GitHub heatmap colors: #161b22 (none), #0e4429 (low), #006d32 (med-low), #26a641 (med), #22c55e (high) -->
     <!-- Row 0 -->
-    <use href="#pixel" x="0" y="0" fill="#1f2937"/>
-    <use href="#pixel" x="30" y="0" fill="#22c55e"/>
-    <use href="#pixel" x="60" y="0" fill="#1f2937"/>
-    <use href="#pixel" x="90" y="0" fill="#22c55e"/>
-    <use href="#pixel" x="120" y="0" fill="#1f2937"/>
-    <use href="#pixel" x="150" y="0" fill="#22c55e"/>
-    <use href="#pixel" x="180" y="0" fill="#1f2937"/>
+    <use href="#heatPixel" x="0" y="0" fill="#161b22"/>
+    <use href="#heatPixel" x="30" y="0" fill="#0e4429"/>
+    <use href="#heatPixel" x="60" y="0" fill="#161b22"/>
+    <use href="#heatPixel" x="90" y="0" fill="#006d32"/>
+    <use href="#heatPixel" x="120" y="0" fill="#161b22"/>
+    <use href="#heatPixel" x="150" y="0" fill="#26a641"/>
+    <use href="#heatPixel" x="180" y="0" fill="#1f2937"/>
     <!-- Row 1 -->
-    <use href="#pixel" x="0" y="30" fill="#22c55e"/>
-    <use href="#pixel" x="30" y="30" fill="#1f2937"/>
-    <use href="#pixel" x="60" y="30" fill="#22c55e" opacity="0.6"/>
-    <use href="#pixel" x="90" y="30" fill="#1f2937"/>
-    <use href="#pixel" x="120" y="30" fill="#22c55e"/>
-    <use href="#pixel" x="150" y="30" fill="#1f2937"/>
-    <use href="#pixel" x="180" y="30" fill="#22c55e"/>
+    <use href="#heatPixel" x="0" y="30" fill="#0e4429"/>
+    <use href="#heatPixel" x="30" y="30" fill="#161b22"/>
+    <use href="#heatPixel" x="60" y="30" fill="#006d32"/>
+    <use href="#heatPixel" x="90" y="30" fill="#1f2937"/>
+    <use href="#heatPixel" x="120" y="30" fill="#26a641"/>
+    <use href="#heatPixel" x="150" y="30" fill="#161b22"/>
+    <use href="#heatPixel" x="180" y="30" fill="#0e4429"/>
     <!-- Row 2 -->
-    <use href="#pixel" x="0" y="60" fill="#1f2937"/>
-    <use href="#pixel" x="30" y="60" fill="#22c55e"/>
-    <use href="#pixel" x="60" y="60" fill="#1f2937"/>
-    <use href="#pixel" x="90" y="60" fill="#22c55e"/>
-    <use href="#pixel" x="120" y="60" fill="#1f2937"/>
-    <use href="#pixel" x="150" y="60" fill="#22c55e"/>
-    <use href="#pixel" x="180" y="60" fill="#1f2937"/>
+    <use href="#heatPixel" x="0" y="60" fill="#1f2937"/>
+    <use href="#heatPixel" x="30" y="60" fill="#006d32"/>
+    <use href="#heatPixel" x="60" y="60" fill="#161b22"/>
+    <use href="#heatPixel" x="90" y="60" fill="#26a641"/>
+    <use href="#heatPixel" x="120" y="60" fill="#1f2937"/>
+    <use href="#heatPixel" x="150" y="60" fill="#22c55e"/>
+    <use href="#heatPixel" x="180" y="60" fill="#161b22"/>
     <!-- Row 3 -->
-    <use href="#pixel" x="0" y="90" fill="#22c55e" opacity="0.4"/>
-    <use href="#pixel" x="30" y="90" fill="#1f2937"/>
-    <use href="#pixel" x="60" y="90" fill="#22c55e"/>
-    <use href="#pixel" x="90" y="90" fill="#22c55e"/>
-    <use href="#pixel" x="120" y="90" fill="#1f2937"/>
-    <use href="#pixel" x="150" y="90" fill="#22c55e" opacity="0.6"/>
-    <use href="#pixel" x="180" y="90" fill="#1f2937"/>
+    <use href="#heatPixel" x="0" y="90" fill="#0e4429"/>
+    <use href="#heatPixel" x="30" y="90" fill="#161b22"/>
+    <use href="#heatPixel" x="60" y="90" fill="#26a641"/>
+    <use href="#heatPixel" x="90" y="90" fill="#006d32"/>
+    <use href="#heatPixel" x="120" y="90" fill="#161b22"/>
+    <use href="#heatPixel" x="150" y="90" fill="#0e4429"/>
+    <use href="#heatPixel" x="180" y="90" fill="#1f2937"/>
     <!-- Row 4 -->
-    <use href="#pixel" x="0" y="120" fill="#1f2937"/>
-    <use href="#pixel" x="30" y="120" fill="#22c55e"/>
-    <use href="#pixel" x="60" y="120" fill="#1f2937"/>
-    <use href="#pixel" x="90" y="120" fill="#1f2937"/>
-    <use href="#pixel" x="120" y="120" fill="#22c55e"/>
-    <use href="#pixel" x="150" y="120" fill="#1f2937"/>
-    <use href="#pixel" x="180" y="120" fill="#22c55e"/>
+    <use href="#heatPixel" x="0" y="120" fill="#161b22"/>
+    <use href="#heatPixel" x="30" y="120" fill="#26a641"/>
+    <use href="#heatPixel" x="60" y="120" fill="#1f2937"/>
+    <use href="#heatPixel" x="90" y="120" fill="#161b22"/>
+    <use href="#heatPixel" x="120" y="120" fill="#006d32"/>
+    <use href="#heatPixel" x="150" y="120" fill="#161b22"/>
+    <use href="#heatPixel" x="180" y="120" fill="#26a641"/>
     <!-- Row 5 -->
-    <use href="#pixel" x="0" y="150" fill="#22c55e"/>
-    <use href="#pixel" x="30" y="150" fill="#1f2937"/>
-    <use href="#pixel" x="60" y="150" fill="#22c55e"/>
-    <use href="#pixel" x="90" y="150" fill="#1f2937"/>
-    <use href="#pixel" x="120" y="150" fill="#22c55e"/>
-    <use href="#pixel" x="150" y="150" fill="#1f2937"/>
-    <use href="#pixel" x="180" y="150" fill="#22c55e"/>
+    <use href="#heatPixel" x="0" y="150" fill="#006d32"/>
+    <use href="#heatPixel" x="30" y="150" fill="#161b22"/>
+    <use href="#heatPixel" x="60" y="150" fill="#22c55e"/>
+    <use href="#heatPixel" x="90" y="150" fill="#1f2937"/>
+    <use href="#heatPixel" x="120" y="150" fill="#0e4429"/>
+    <use href="#heatPixel" x="150" y="150" fill="#161b22"/>
+    <use href="#heatPixel" x="180" y="150" fill="#006d32"/>
     <!-- Row 6 -->
-    <use href="#pixel" x="0" y="180" fill="#1f2937"/>
-    <use href="#pixel" x="30" y="180" fill="#22c55e" opacity="0.5"/>
-    <use href="#pixel" x="60" y="180" fill="#1f2937"/>
-    <use href="#pixel" x="90" y="180" fill="#22c55e"/>
-    <use href="#pixel" x="120" y="180" fill="#1f2937"/>
-    <use href="#pixel" x="150" y="180" fill="#22c55e"/>
-    <use href="#pixel" x="180" y="180" fill="#1f2937"/>
+    <use href="#heatPixel" x="0" y="180" fill="#1f2937"/>
+    <use href="#heatPixel" x="30" y="180" fill="#0e4429"/>
+    <use href="#heatPixel" x="60" y="180" fill="#161b22"/>
+    <use href="#heatPixel" x="90" y="180" fill="#26a641"/>
+    <use href="#heatPixel" x="120" y="180" fill="#161b22"/>
+    <use href="#heatPixel" x="150" y="180" fill="#22c55e"/>
+    <use href="#heatPixel" x="180" y="180" fill="#1f2937"/>
   </g>
 
   <!-- Bottom accent line -->

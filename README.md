@@ -4,13 +4,11 @@
 
 ---
 
-### `$ git log --graph --oneline --decorate -3`
-
-```bash
-* 7f3a2b1 (HEAD -> main) linux internals & offensive security (pwn.college, TryHackMe)
-* 4c9e8d2 quiet web & mobile tools (FastAPI, Next.js, Supabase, MapLibre)
-* 1a2b3c4 restoring old compact cameras
-```
+<pre><code>$ git log --oneline -3
+7f3a2b1  linux internals &amp; offensive security (pwn.college, TryHackMe)
+4c9e8d2  quiet web &amp; mobile tools (FastAPI, Next.js, Supabase)
+1a2b3c4  restoring old compact cameras
+</code></pre>
 
 ---
 
