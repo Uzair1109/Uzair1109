@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Uzair Tajin" />
+  <img src="./assets/header.svg" width="100%" max-width="1280" alt="Uzair Tajin" />
 </p>
 
 ---
@@ -14,12 +14,7 @@
 
 ---
 
-### Stats & Streak
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Uzair1109&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=e5e7eb&icon_color=22c55e&border_color=1f2937" alt="GitHub Stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uzair1109&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=e5e7eb&border_color=1f2937" alt="Top Languages" height="165">
-</p>
+### Streak
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Uzair1109&theme=github-dark&hide_border=true&background=0d1117&stroke=1f2937&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&sideNums=e5e7eb&currStreakNum=e5e7eb&sideLabels=9ca3af&dates=9ca3af" alt="GitHub Streak" height="165">
@@ -32,15 +27,9 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[surveillance-camera-map](https://github.com/Uzair1109/surveillance-camera-map)** | Maps OSM cameras in Bengaluru with building-clipped view cones & privacy routing | `Python` `FastAPI` `MapLibre` `PostGIS` |
-| **[plot-habit-tracker](https://github.com/Uzair1109/plot-habit-tracker)** | Minimalist habit tracker with a 365-day heatmap & interactive koi pond | `Next.js` `TypeScript` `Supabase` `Tailwind` |
-| **[bengaluru-airpulse-3d](https://github.com/Uzair1109/bengaluru-airpulse-3d)** | 3D air-quality visualization & forecasting across 15 Bengaluru zones | `React` `deck.gl` `MapLibre` `D3` |
-| **[scratchpad](https://github.com/Uzair1109/scratchpad)** | Daily lab notes, Linux commands, and C/DSA snippets | `Markdown` `C` `Bash` `Python` |
-
----
-
-```bash
-$ git push origin main
-```
+| **[plot-habit-tracker](https://github.com/Uzair1109/plot-habit-tracker)** | Minimalist habit tracker with 365-day heatmap & interactive koi pond | `Next.js` `TS` `Supabase` `Tailwind` |
+| **[bengaluru-airpulse-3d](https://github.com/Uzair1109/bengaluru-airpulse-3d)** | 3D air-quality viz & forecasting across 15 Bengaluru zones | `React` `deck.gl` `MapLibre` `D3` |
+| **[scratchpad](https://github.com/Uzair1109/scratchpad)** | Daily lab notes, Linux commands, C/DSA snippets | `MD` `C` `Bash` `Python` |
 
 ---
 
